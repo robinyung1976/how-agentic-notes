@@ -14,7 +14,7 @@ Datawhale 87 期组队学习《How-Agentic：从零开始设计智能体》的�
 
 | Task | 主题 | 笔记 |
 |---|---|---|
-| Task 01 | 第 1 章 认识智能体（环境配置、Agent Loop 与旅行助手起步） | [学习笔记](notes/task01-agent-loop.md) |
+| Task 01 | 第 1 章 认识智能体（环境配置、Agent Loop 与旅行助手起步） | [学习笔记](notes/how-agentic-task01-agent-loop.md) |
 | Task 02 | 第 2 章 工具与执行 | 学习中 |
 | Task 03 | 第 3 章 理解上下文 | 待开始 |
 | Task 04 | 第 4 章 知识与记忆 | 待开始 |
