@@ -20,4 +20,4 @@ Datawhale 87 期组队学习《How-Agentic：从零开始设计智能体》的�
 - [Task01 笔记](notes/how-agentic-task01-agent-loop.md)
 - [Task02 笔记](notes/how-agentic-task02-tools-execution.md)
 
-笔记都是自己跑完实验、对着代码写的，没抄教程。跑通的部分写实测，没跑的部分（比如 Task02 里需要高德 Key 的三个地图实验）会标清楚是读文档理解的，不冒充实测。写得不对的地方，欢迎来找我聊。
+笔记都是自己跑完实验、对着代码写的，没抄教程，实验都是真跑的——包括 Task02 里补完高德 Key 之后实跑的三个地图实验。写得不对的地方，欢迎来找我聊。
