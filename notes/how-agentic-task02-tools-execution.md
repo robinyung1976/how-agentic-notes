@@ -123,6 +123,6 @@
 ## 打卡
 
 - 笔记链接：https://github.com/robinyung1976/how-agentic-notes/blob/main/notes/how-agentic-task02-tools-execution.md
-- 提交时间：2026-12-17
+- 提交时间：2026-12-18
 
 （上面那些数字——21 条消息、工具各调用几次、6 次搜索里 4 成 2 败、2-1/2-2 每一步的返回结果——都是从 `runs/20261217-213332-4f08e9/messages.json` 和两个实验的 `result.json` 里读出来的真实数据。地图三实验是补完高德 Key 后实跑的：2-3 的单组 11 次调用/6 轮模型、2-4 两组对照、2-5 两组对照的调用记录，都来自 `runs/20261218-*` 三个目录里的 `messages.json` 和 `itinerary.md`，步行距离 1831/831/2662 米也是地图 MCP 实时返回、从行程文件里读出来的。思考题是我对着正文和源码自己答的。）
