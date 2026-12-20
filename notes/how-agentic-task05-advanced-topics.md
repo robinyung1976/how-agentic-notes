@@ -33,7 +33,7 @@
 
 ### 7-1 从筹备经历到技能复用：手册读了，但没看出收益
 
-工作区 `results/my-skill`，按顺序跑了 `collect`（真实 API 完成广场任务）→ `distill`（从工具记录提炼技能）→ `review`（本地核验一条经验）→ 两次 `compare`。整个工作区到第一次对照结束共 10 次请求、13393 token。
+工作区 `results/my-skill`，按顺序跑了 `collect`（真实 API 完成广场任务）→ `distill`（从工具记录提炼技能）→ `review`（本地核验一条经验）→ 两次 `compare`。到第一次对照结束是 10 次请求、13393 token（collect 3 + distill 1 + 第一次 compare 6）；加上第二次改写对照，整个工作区最终 16 次请求、22480 token。
 
 `distill` 生成的 `skill.md` 是 6 步：查场地规则、看仓库库存、按人数算最低配备、预览验证、按预览调整、交付。
 
