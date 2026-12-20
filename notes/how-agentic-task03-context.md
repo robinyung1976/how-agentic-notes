@@ -139,4 +139,4 @@ KV 对照要证明的是"复用前缀算出来的结果和全量重算一样"，
 - 笔记链接：https://github.com/robinyung1976/how-agentic-notes/blob/main/notes/how-agentic-task03-context.md
 - 提交时间：2026-12-20
 
-（上面那些数字都是真跑出来的：3-1 的 24 条测量来自 `runs/20261220T102449_ec8dcaf8/summary.csv`；3-2 的 12000/28000 两组来自 `runs/20261220-140001-1e49c5/` 下两组的 `messages.json`、`usage.jsonl` 和 `comparison.json`；3-3 的 9/9 位置、3.91e-05 和 1.84 倍来自 `runs/20261220T102840_3025de22/measurements.json`、`verification.json`；3-4 的 16 次命中量来自 `/tmp/ch3-4-run2.log` 和对应 run 目录；主案例四个练习来自 `travel_assistant/runs/practice-20261220-*`。思考题是我对着第 3 章正文和源码自己答的。）
+（上面那些数字都是真跑出来的：3-1 的 24 条测量来自 `runs/20261220T102449_ec8dcaf8/summary.csv`；3-2 的 12000/28000 两组来自 `runs/20261220-140001-1e49c5/` 下两组的 `messages.json`、`usage.jsonl` 和 `comparison.json`；3-3 的 9/9 位置、3.91e-05 和 1.84 倍来自 `runs/20261220T102840_3025de22/measurements.json`、`verification.json`；3-4 的 16 次命中量来自 `3-4_prefix_cache/runs/20261220T054954_6c354841/measurements.json`；主案例四个练习来自 `travel_assistant/runs/practice-20261220-*`。思考题是我对着第 3 章正文和源码自己答的。）
