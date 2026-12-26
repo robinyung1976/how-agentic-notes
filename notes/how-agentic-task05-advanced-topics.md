@@ -209,6 +209,16 @@
 
 - 笔记链接：https://github.com/robinyung1976/how-agentic-notes/blob/main/notes/how-agentic-task05-advanced-topics.md
 - 提交时间：2026-12-20
-- 五个 Task 齐活了吗：五份笔记都已写好并发布到公开仓库，平台 `wishes` 的提交要本人点，我没代做。
+- 五个 Task 齐活了吗：五份笔记都已写好并发布到公开仓库，平台 `wishes` 的五个链接后来都由本人提交，达标。
 
 （上面那些数字都是真跑出来的：7-1 的技能、审阅三次读数、两次 compare 的轨迹与 token 在 `chapter07/results/my-skill/` 的 `skill.md`、`operations/*-skill-compare/RESULTS.md` 与 `comparison.json` 里；7-2 三份候选的 `proposal.json`/`development.json`、故障注入与 `fixed2` 的 `RESULTS.md`/`gate.json`、两次 `program-use` 的 `task/events.json` 都在 `results/my-checker/`；7-3 的四行对照、版本编号与 `show` 输出在 `results/my-versions/`；6-4 的 12 次调用、甲发给乙的消息与六个结果文件在 `chapter06/6-4_information_distribution/runs/my_pair_flash/`，首次失败的两次调用留在 `runs/my_pair/`。思考题是我对着第 6、7 章正文和源码自己答的。）
+
+## 加分项：顺手整理了一份 how-agentic-dev skill
+
+最后一个 task 通知里提了个加分项：用 AI 把 how-agentic 的开发经验和踩坑整理成一份 skill，交 skill 链接，优秀的有机会入选课程番外。平台上没看到单独的提交入口，我就把链接挂在这份 Task5 笔记里，另外在群里 at 专业助教。
+
+skill 链接：https://github.com/robinyung1976/how-agentic-dev
+
+不是把这份笔记再抄一遍。仓库根目录放的是能直接装进 WorkBuddy 的 `SKILL.md`，分章节收了上篇四章和下篇第 6/7 章的知识点，加上我实跑踩过的坑（模型 ID 下线、推理模型思维链吃满 `max_tokens`、HF 代理走镜像、uv 参数、高德 Key 两条通道、预算触顶、检查器边界符号这些），按"症状 → 根因 → 规避"写，另带两个能跑的脚本：环境自检（只报键名，不显示密钥）和模型兼容性探测。
+
+探测脚本拿我自己的环境实跑时，一句"只回复 OK"用了 36 个 completion token、其中 34 个是 reasoning token，正好把 6-4 那个 `empty_response` 的坑给测出来了。仓库里还附了 `how-agentic-dev.zip`，解压到 `~/.workbuddy/skills/` 就能装。
