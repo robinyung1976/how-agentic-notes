@@ -27,3 +27,7 @@ Datawhale 87 期组队学习《How-Agentic：从零开始设计智能体》的�
 - [Task05 笔记](notes/how-agentic-task05-advanced-topics.md)
 
 笔记都是自己跑完实验、对着代码写的，没抄教程，实验都是真跑的——包括 Task02 补完高德 Key 后实跑的三个地图实验、Task03 四个随文实验、Task04 三个随文实验和主案例练习，以及 Task05 下篇两章的对照实验。跑失败或没看出收益的地方也照实留着。写得不对的地方，欢迎来找我聊。
+
+## 加分项
+
+- [how-agentic-dev 开发 skill](https://github.com/robinyung1976/how-agentic-dev)：教程知识点＋真实踩坑＋可运行自检脚本，链接也并入 Task05 笔记末尾。
